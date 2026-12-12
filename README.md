@@ -22,16 +22,16 @@ Proven track record of owning multi-account SEO roadmaps, mentoring junior SEO s
 
 ## Search & AI Visibility Benchmarks
 
-| # | Brand / Domain | Industry & Target Markets | Core Search Focus | Verified Organic & AI Search Outcomes |
-| :- | :--- | :--- | :--- | :--- |
-| **01** | **Grest** (`grest.in`) | Refurbished Apple E-Commerce (India) | Commercial E-Commerce SEO & Rich Snippets | **+258%** clicks in 6 months (**20.2K → 72.4K**); **525K** total clicks & **37.2M** impressions |
-| **02** | **SquareOps** (`squareops.com`) | B2B DevOps & Cloud Consulting (US & India) | BOFU Pipeline & Technical Authority SEO | **3.6x** impressions (**631K → 2.27M**); leads scaled from **~5/quarter to 10–15/month** |
-| **03** | **UnFoldMart** (`unfoldmart.com` / `.de`) | Digital Growth Agency (India, DE, CA, NL) | International & German Localization SEO | **1.91M** overall impressions; **398K** DE impressions; **+1,676%** DE organic traffic lift |
-| **04** | **Atmosly** (`atmosly.com`) | Kubernetes & Cloud SaaS (US & India) | SaaS Category & Product-Led Growth SEO | **60%+** organic traffic growth and Page-1 rankings across core commercial terms |
-| **05** | **Flâneur Chocolates** (`theflaneur.in`) | Luxury D2C Confectionery by Haldiram's (India) | D2C Discovery & Merchant Schema SEO | **503K** impressions, **3.57K** clicks, and **9.4** average search position |
-| **06** | **DocTrePat** (`doctrepat.co.in`) | Healthcare & Medical Tourism (Kenya & Nigeria) | Cross-Border Patient Acquisition SEO | **400%+** agency-reported organic traffic growth across target corridors |
-| **07** | **PlayCTRL** (`playctrl.co`) | Pickleball Equipment E-Commerce (Webflow) | Webflow Technical & Category SEO | **32.8K** impressions, **451** clicks, **1.4%** CTR, and **10.8** average position |
-| **08** | **GEO / AEO & RevFind.ai** | AI Search & SEO Workflow Automation | LLM Citation Engineering & SME Advisory | **101** AI-cited pages & **30** brand mentions across ChatGPT, Gemini & Google AI |
+| Sr. No. | Brand / Domain | Vertical & Markets | Verified Outcomes |
+| :-: | :--- | :--- | :--- |
+| **1** | **Grest** (`grest.in`) | Refurbished Apple E-Commerce (India) | **+258%** clicks in 6 mos (**20.2K → 72.4K**); **525K** total clicks & **37.2M** impressions |
+| **2** | **SquareOps** (`squareops.com`) | B2B DevOps & Cloud (US & India) | **3.6x** impressions (**631K → 2.27M**); leads scaled **~5/qtr → 10–15/mo** |
+| **3** | **UnFoldMart** (`unfoldmart.com` / `.de`) | Growth Agency (India, DE, CA, NL) | **1.91M** impressions; **398K** DE impressions; **+1,676%** DE traffic lift |
+| **4** | **Atmosly** (`atmosly.com`) | Kubernetes & Cloud SaaS (US & India) | **60%+** organic traffic growth & Page-1 rankings on core terms |
+| **5** | **Flâneur Chocolates** (`theflaneur.in`) | Luxury D2C by Haldiram's (India) | **503K** impressions, **3.57K** clicks & **9.4** avg. position |
+| **6** | **DocTrePat** (`doctrepat.co.in`) | Medical Tourism (Kenya & Nigeria) | **400%+** agency-reported organic traffic growth |
+| **7** | **PlayCTRL** (`playctrl.co`) | Pickleball E-Commerce (Webflow) | **32.8K** impressions, **451** clicks, **1.4%** CTR & **10.8** avg. position |
+| **8** | **GEO / AEO & RevFind.ai** | AI Search & SEO Automation | **101** AI-cited pages & **30** brand mentions across ChatGPT, Gemini & Google AI |
 
 ---
 
@@ -58,9 +58,23 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 1: Grest (`grest.in`) — Scaling Refurbished Apple E-Commerce Against Category Giants
 * **Tools & Platforms Used:** Google Search Console (GSC), Google Analytics 4 (GA4), SEMrush, Ahrefs, Screaming Frog, Shopify, JSON-LD Schema.
 
-| About the Company | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **Grest** (`grest.in`) is an Indian consumer electronics e-commerce brand specializing in certified refurbished Apple devices (iPhones and MacBooks), competing directly against established recommerce giants like Cashify. | Competing in India's high-intent refurbished electronics market against high-authority incumbents required winning transactional and commercial search queries without over-relying on paid ads. | • **Commercial & Transactional Intent Mapping:** Restructured iPhone, MacBook, and model-level category/product pages around buyer modifiers (price, condition grade, warranty, model comparisons).<br>• **Internal Link Equity & Crawl Architecture:** Connected informational buying guides to high-converting product listings via contextual hub-and-spoke internal linking.<br>• **Rich Snippets & Schema Deployment:** Implemented **Product, Offer, AggregateRating, and Breadcrumb** JSON-LD schema to boost SERP CTR.<br>• **Competitor Gap Execution:** Audited competitor ranking gaps to capture underserved long-tail Apple model queries. | • **+258% organic click growth** in 6 months (**20.2K → 72.4K** clicks)<br>• **+160% organic impression growth** in 6 months (**2.9M → 7.55M**)<br>• Average search position improved from **15.4 → 8.6** with **57+ Top-3 rankings**<br>• Custom GSC property view: **525K clicks**, **37.2M impressions**, **1.4% CTR**, **6.8 avg. position** |
+**About the Company**  
+**Grest** (`grest.in`) is an Indian consumer electronics e-commerce brand specializing in certified refurbished Apple devices (iPhones and MacBooks), competing directly against established recommerce giants like Cashify.
+
+**Challenge**  
+Competing in India's high-intent refurbished electronics market against high-authority incumbents required winning transactional and commercial search queries without over-relying on paid ads.
+
+**Strategy & Execution (What & How)**
+* **Commercial & Transactional Intent Mapping:** Restructured iPhone, MacBook, and model-level category/product pages around buyer modifiers (price, condition grade, warranty, model comparisons).
+* **Internal Link Equity & Crawl Architecture:** Connected informational buying guides to high-converting product listings via contextual hub-and-spoke internal linking.
+* **Rich Snippets & Schema Deployment:** Implemented **Product, Offer, AggregateRating, and Breadcrumb** JSON-LD schema to boost SERP CTR.
+* **Competitor Gap Execution:** Audited competitor ranking gaps to capture underserved long-tail Apple model queries.
+
+**Verified Outcomes**
+* **+258% organic click growth** in 6 months (**20.2K → 72.4K** clicks)
+* **+160% organic impression growth** in 6 months (**2.9M → 7.55M**)
+* Average search position improved from **15.4 → 8.6** with **57+ Top-3 rankings**
+* Custom GSC property view: **525K clicks**, **37.2M impressions**, **1.4% CTR**, **6.8 avg. position**
 
 ![Grest GSC Performance](<Grest GSC.jpeg>)
 ![Grest Data](<Grest Data.jpeg>)
@@ -72,9 +86,21 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 2: SquareOps (`squareops.com`) — B2B DevOps & Cloud Infrastructure Pipeline Growth
 * **Tools & Platforms Used:** Google Search Console (GSC), Google Analytics 4 (GA4), SEMrush, Ahrefs, Screaming Frog, WordPress, Looker Studio.
 
-| About the Company | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **SquareOps** (`squareops.com`) is a B2B DevOps and cloud engineering consultancy helping fast-growing technology companies across the **United States and India** automate cloud infrastructure, CI/CD, and cloud cost optimization. | High-ticket B2B DevOps services face long enterprise sales cycles; generic top-of-funnel blog traffic failed to convert technical decision-makers (CTOs, VP Engineering, DevOps Leads) into qualified sales leads. | • **Bottom-of-Funnel (BOFU) Service Pages:** Built and optimized high-intent commercial landing pages targeting enterprise cloud migration, Kubernetes management, and DevOps consulting queries.<br>• **Technical Authority & Comparison Content:** Authored engineering-grade solution guides and comparison pages structured for both Google SERPs and AI answer engines.<br>• **Pipeline-First Keyword Prioritization:** Shifted focus from vanity search volume to high-intent commercial terms aligned with qualified B2B lead generation across the US and India. | • **3.6x organic impression growth** (**631K → 2.27M** impressions)<br>• **1,900+ ranking keywords** (**77 Top-10 rankings**, **6 Top-3 rankings**)<br>• **Inbound Lead Surge:** Client-reported qualified leads scaled from **~5/quarter to 10–15/month** |
+**About the Company**  
+**SquareOps** (`squareops.com`) is a B2B DevOps and cloud engineering consultancy helping fast-growing technology companies across the **United States and India** automate cloud infrastructure, CI/CD, and cloud cost optimization.
+
+**Challenge**  
+High-ticket B2B DevOps services face long enterprise sales cycles; generic top-of-funnel blog traffic failed to convert technical decision-makers (CTOs, VP Engineering, DevOps Leads) into qualified sales leads.
+
+**Strategy & Execution (What & How)**
+* **Bottom-of-Funnel (BOFU) Service Pages:** Built and optimized high-intent commercial landing pages targeting enterprise cloud migration, Kubernetes management, and DevOps consulting queries.
+* **Technical Authority & Comparison Content:** Authored engineering-grade solution guides and comparison pages structured for both Google SERPs and AI answer engines.
+* **Pipeline-First Keyword Prioritization:** Shifted focus from vanity search volume to high-intent commercial terms aligned with qualified B2B lead generation across the US and India.
+
+**Verified Outcomes**
+* **3.6x organic impression growth** (**631K → 2.27M** impressions)
+* **1,900+ ranking keywords** (**77 Top-10 rankings**, **6 Top-3 rankings**)
+* **Inbound Lead Surge:** Client-reported qualified leads scaled from **~5/quarter to 10–15/month**
 
 ![SquareOps Data](<SquareOps Data.png>)
 
@@ -83,9 +109,21 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 3: UnFoldMart (`unfoldmart.com` & `unfoldmart.de`) — International & German Localization SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Ahrefs, Screaming Frog, ProRankTracker, Ubersuggest, Webflow, AgencyAnalytics.
 
-| About the Company | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **UnFoldMart** (`unfoldmart.com` / `unfoldmart.de`) is a full-service digital growth and performance marketing agency serving B2B, SaaS, and consumer brands across **India, Germany, Canada, and the Netherlands**. | Expanding organic client acquisition into competitive European and North American markets—specifically **Germany (`DE`)**—required localized regional landing pages, accurate international targeting, and domain authority building. | • **German & Multi-Regional Localization:** Built localized German service hubs and city-specific landing pages (`unfoldmart.com/de` and `unfoldmart.de`) aligned with regional search intent.<br>• **International Architecture & Technical Hygiene:** Optimized site structure, internal linking, metadata localization, and indexation across multi-country properties.<br>• **Competitor & Market Expansion:** Mapped high-value agency service keywords across Germany, Canada, and the Netherlands to capture inbound B2B demand. | • **1.91M overall GSC impressions** and **7.59K organic clicks**<br>• **398K German GSC impressions** generated from localized expansion<br>• **SEMrush Germany (`DE`) snapshot (Oct 15, 2026):** **324 organic keywords** and **+1,676% organic traffic lift** |
+**About the Company**  
+**UnFoldMart** (`unfoldmart.com` / `unfoldmart.de`) is a full-service digital growth and performance marketing agency serving B2B, SaaS, and consumer brands across **India, Germany, Canada, and the Netherlands**.
+
+**Challenge**  
+Expanding organic client acquisition into competitive European and North American markets—specifically **Germany (`DE`)**—required localized regional landing pages, accurate international targeting, and domain authority building.
+
+**Strategy & Execution (What & How)**
+* **German & Multi-Regional Localization:** Built localized German service hubs and city-specific landing pages (`unfoldmart.com/de` and `unfoldmart.de`) aligned with regional search intent.
+* **International Architecture & Technical Hygiene:** Optimized site structure, internal linking, metadata localization, and indexation across multi-country properties.
+* **Competitor & Market Expansion:** Mapped high-value agency service keywords across Germany, Canada, and the Netherlands to capture inbound B2B demand.
+
+**Verified Outcomes**
+* **1.91M overall GSC impressions** and **7.59K organic clicks**
+* **398K German GSC impressions** generated from localized expansion
+* **SEMrush Germany (`DE`) snapshot (Oct 15, 2026):** **324 organic keywords** and **+1,676% organic traffic lift**
 
 ![UnFoldMart Data](<UnFoldMart Data.jpeg>)
 ![UnFoldMart Top Pages](<UnFoldMart Pages.jpeg>)
@@ -100,9 +138,20 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 4: Atmosly (`atmosly.com`) — B2B Kubernetes & Cloud SaaS Organic Growth
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Ahrefs, Screaming Frog, Webflow, ChatGPT, Claude.
 
-| About the Company | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **Atmosly** (`atmosly.com`) is a B2B cloud and Kubernetes management SaaS platform built for DevOps teams across the **United States and India** to simplify cluster operations, deployments, and cloud workflows. | Breaking into a competitive developer-tools and Kubernetes SaaS category required building topical authority from the ground up and ranking on Page 1 for commercial product-led terms. | • **Product-Led SEO & Use-Case Architecture:** Mapped SaaS feature pages and developer pain-point queries (Kubernetes deployment, cluster monitoring, DevOps automation) into structured topic clusters.<br>• **Entity & AI Search Optimization:** Structured technical definitions, product comparisons, and answer-first blocks for Google SERPs and AI overviews.<br>• **On-Page & Internal Link Optimization:** Strengthened semantic relevance and internal link flow across core product and documentation pages. | • **60%+ client-reported organic traffic growth**<br>• **Page-1 Google rankings** achieved across core commercial Kubernetes and cloud SaaS terms |
+**About the Company**  
+**Atmosly** (`atmosly.com`) is a B2B cloud and Kubernetes management SaaS platform built for DevOps teams across the **United States and India** to simplify cluster operations, deployments, and cloud workflows.
+
+**Challenge**  
+Breaking into a competitive developer-tools and Kubernetes SaaS category required building topical authority from the ground up and ranking on Page 1 for commercial product-led terms.
+
+**Strategy & Execution (What & How)**
+* **Product-Led SEO & Use-Case Architecture:** Mapped SaaS feature pages and developer pain-point queries (Kubernetes deployment, cluster monitoring, DevOps automation) into structured topic clusters.
+* **Entity & AI Search Optimization:** Structured technical definitions, product comparisons, and answer-first blocks for Google SERPs and AI overviews.
+* **On-Page & Internal Link Optimization:** Strengthened semantic relevance and internal link flow across core product and documentation pages.
+
+**Verified Outcomes**
+* **60%+ client-reported organic traffic growth**
+* **Page-1 Google rankings** achieved across core commercial Kubernetes and cloud SaaS terms
 
 ![Atmosly Data](<Atmosly Data.png>)
 
@@ -111,9 +160,21 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 5: Flâneur Chocolates (`theflaneur.in`) — Luxury D2C E-Commerce SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Screaming Frog, Shopify, JSON-LD Structured Data.
 
-| About the Company | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **Flâneur Chocolates** (`theflaneur.in`) is a luxury artisanal chocolate and gifting D2C brand by **Haldiram's**, targeting premium consumers across **India**. | Scaling non-branded organic discovery in India's competitive gourmet gifting and luxury confectionery market required strong category relevance and rich e-commerce search enhancements. | • **Category & Gifting Collection Optimization:** Optimized product descriptions, artisanal collections, and festive/corporate gifting pages for high-intent discovery keywords.<br>• **E-Commerce Schema Deployment:** Implemented **Product, Merchant Listing, and Breadcrumb** structured data to improve rich snippet eligibility and shopping visibility.<br>• **Crawl & On-Page Hygiene:** Improved internal linking across seasonal collections and core SKUs. | • **503K organic impressions** across India<br>• **3.57K organic clicks**<br>• **9.4 average search position** across non-branded and branded confectionery queries |
+**About the Company**  
+**Flâneur Chocolates** (`theflaneur.in`) is a luxury artisanal chocolate and gifting D2C brand by **Haldiram's**, targeting premium consumers across **India**.
+
+**Challenge**  
+Scaling non-branded organic discovery in India's competitive gourmet gifting and luxury confectionery market required strong category relevance and rich e-commerce search enhancements.
+
+**Strategy & Execution (What & How)**
+* **Category & Gifting Collection Optimization:** Optimized product descriptions, artisanal collections, and festive/corporate gifting pages for high-intent discovery keywords.
+* **E-Commerce Schema Deployment:** Implemented **Product, Merchant Listing, and Breadcrumb** structured data to improve rich snippet eligibility and shopping visibility.
+* **Crawl & On-Page Hygiene:** Improved internal linking across seasonal collections and core SKUs.
+
+**Verified Outcomes**
+* **503K organic impressions** across India
+* **3.57K organic clicks**
+* **9.4 average search position** across non-branded and branded confectionery queries
 
 ![Flâneur Data](<Flaneur Data.jpeg>)
 ![Flâneur Top Pages](<Flaneur Pages.jpeg>)
@@ -124,12 +185,22 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 6: DocTrePat (`doctrepat.co.in`) — Cross-Border Healthcare & Medical Tourism SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Ahrefs, Screaming Frog, WordPress.
 
-| About the Company | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **DocTrePat** (`doctrepat.co.in`) is a healthcare and medical tourism facilitation platform connecting international patients in **Kenya and Nigeria** with specialized medical treatment and hospitals in India. | Capturing cross-border patient search demand required addressing region-specific medical terminology, treatment queries, and high-trust E-E-A-T healthcare content signals. | • **Cross-Border Treatment Intent Mapping:** Built dedicated treatment, specialty, and hospital discovery pages tailored to how patients in Kenya and Nigeria search for medical care abroad.<br>• **E-E-A-T & Healthcare Content Structuring:** Organized clinical procedures, cost expectations, and patient guidance into clear, trustworthy landing pages.<br>• **International On-Page Optimization:** Aligned metadata, headings, and internal links for African regional search queries. | • **400%+ agency-reported organic traffic growth** across targeted Kenyan and Nigerian healthcare search corridors |
+**About the Company**  
+**DocTrePat** (`doctrepat.co.in`) is a healthcare and medical tourism facilitation platform connecting international patients in **Kenya and Nigeria** with specialized medical treatment and hospitals in India.
+
+**Challenge**  
+Capturing cross-border patient search demand required addressing region-specific medical terminology, treatment queries, and high-trust E-E-A-T healthcare content signals.
+
+**Strategy & Execution (What & How)**
+* **Cross-Border Treatment Intent Mapping:** Built dedicated treatment, specialty, and hospital discovery pages tailored to how patients in Kenya and Nigeria search for medical care abroad.
+* **E-E-A-T & Healthcare Content Structuring:** Organized clinical procedures, cost expectations, and patient guidance into clear, trustworthy landing pages.
+* **International On-Page Optimization:** Aligned metadata, headings, and internal links for African regional search queries.
+
+**Verified Outcomes**
+* **400%+ agency-reported organic traffic growth** across targeted Kenyan and Nigerian healthcare search corridors
 
 ![DocTrePat GSC](<Doctrepat GSC.jpeg>)
-![DocTrePat Data](<Dcotrepat Data.jpeg>)
+![DocTrePat Data](<Doctrepat Data.jpeg>)
 ![DocTrePat Overview](<Doctrepat.jpeg>)
 ![DocTrePat Top Pages](<Doctrepat Pages.jpeg>)
 ![DocTrePat Top Queries](<Doctrepat Queries.jpeg>)
@@ -139,9 +210,21 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 7: PlayCTRL (`playctrl.co`) — Webflow E-Commerce & Niche Sports Category SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Screaming Frog, Webflow.
 
-| About the Company | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **PlayCTRL** (`playctrl.co`) is a modern sports and pickleball equipment e-commerce brand built on **Webflow**, catering to India's rapidly growing pickleball community. | Establishing organic search visibility for a newer Webflow e-commerce storefront in an emerging sports equipment niche required clean technical setup and targeted product/collection optimization. | • **Webflow Technical SEO Hygiene:** Audited and resolved Webflow indexing, canonical tags, metadata templates, and collection URL structures.<br>• **Product & Category Keyword Targeting:** Optimized paddle product pages and collection hubs around buyer-intent pickleball gear queries.<br>• **Search Visibility & CTR Optimization:** Refined title tags and meta descriptions to improve organic click-through rates. | • **32.8K organic impressions**<br>• **451 organic clicks** (**1.4% CTR**)<br>• **10.8 average search position** across core product and category terms |
+**About the Company**  
+**PlayCTRL** (`playctrl.co`) is a modern sports and pickleball equipment e-commerce brand built on **Webflow**, catering to India's rapidly growing pickleball community.
+
+**Challenge**  
+Establishing organic search visibility for a newer Webflow e-commerce storefront in an emerging sports equipment niche required clean technical setup and targeted product/collection optimization.
+
+**Strategy & Execution (What & How)**
+* **Webflow Technical SEO Hygiene:** Audited and resolved Webflow indexing, canonical tags, metadata templates, and collection URL structures.
+* **Product & Category Keyword Targeting:** Optimized paddle product pages and collection hubs around buyer-intent pickleball gear queries.
+* **Search Visibility & CTR Optimization:** Refined title tags and meta descriptions to improve organic click-through rates.
+
+**Verified Outcomes**
+* **32.8K organic impressions**
+* **451 organic clicks** (**1.4% CTR**)
+* **10.8 average search position** across core product and category terms
 
 ![PlayCTRL GSC](<PlayCTRL GSC.jpeg>)
 ![PlayCTRL Data](<PlayCtrl Data.jpeg>)
@@ -151,9 +234,24 @@ pie title Search Growth Mix Across Verticals
 ### Case Study 8: Generative Engine Optimization (GEO / AEO) & SEO Automation (`RevFind.ai`)
 * **Tools & Platforms Used:** ChatGPT, Claude, Gemini, Perplexity, SEMrush AI Search, Zapier, Google Search Console, Looker Studio, AgencyAnalytics, **RevFind.ai** (SEO SME Advisory).
 
-| About the Initiative | Challenge | Strategy & Execution (What & How) | Verified Outcomes |
-| :--- | :--- | :--- | :--- |
-| **AI Search Visibility (GEO / AEO) & Internal SEO Automation** across agency properties and **RevFind.ai**, an internal SEO automation product built at UnFoldMart. | Traditional blue-link rankings alone no longer capture full buyer attention as decision-makers query **ChatGPT, Gemini, and Google AI Overviews**, while manual keyword clustering and reporting slowed multi-account execution. | • **Answer-First GEO / AEO Architecture:** Engineered structured answer blocks, entity definitions, and comparative tables to maximize LLM retrieval and brand citations.<br>• **SEO SME Advisory for RevFind.ai:** Collaborated for 2–3 months with product developers as the SEO Subject Matter Expert, shaping automated audit, keyword, and SEO workflow logic.<br>• **AI & Zapier Workflow Automation:** Built repeatable keyword clustering, content brief generation, and Looker Studio / AgencyAnalytics reporting pipelines. | • **101 AI-cited pages** and **30 brand mentions** tracked in SEMrush AI Search:<br>  — **ChatGPT:** **62** cited pages<br>  — **Gemini:** **31** cited pages<br>  — **Google AI Mode:** **24** cited pages<br>  — **Google AI Overviews:** **3** cited pages<br>• **Germany (`DE`) AI Visibility:** **12 AI-cited pages** in SEMrush DE snapshot |
+**About the Initiative**  
+**AI Search Visibility (GEO / AEO) & Internal SEO Automation** across agency properties and **RevFind.ai**, an internal SEO automation product built at UnFoldMart.
+
+**Challenge**  
+Traditional blue-link rankings alone no longer capture full buyer attention as decision-makers query **ChatGPT, Gemini, and Google AI Overviews**, while manual keyword clustering and reporting slowed multi-account execution.
+
+**Strategy & Execution (What & How)**
+* **Answer-First GEO / AEO Architecture:** Engineered structured answer blocks, entity definitions, and comparative tables to maximize LLM retrieval and brand citations.
+* **SEO SME Advisory for RevFind.ai:** Collaborated for 2–3 months with product developers as the SEO Subject Matter Expert, shaping automated audit, keyword, and SEO workflow logic.
+* **AI & Zapier Workflow Automation:** Built repeatable keyword clustering, content brief generation, and Looker Studio / AgencyAnalytics reporting pipelines.
+
+**Verified Outcomes**
+* **101 AI-cited pages** and **30 brand mentions** tracked in SEMrush AI Search:
+  * **ChatGPT:** **62** cited pages
+  * **Gemini:** **31** cited pages
+  * **Google AI Mode:** **24** cited pages
+  * **Google AI Overviews:** **3** cited pages
+* **Germany (`DE`) AI Visibility:** **12 AI-cited pages** in SEMrush DE snapshot
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#6366F1', 'primaryTextColor': '#FFFFFF', 'pie1': '#10B981', 'pie2': '#3B82F6', 'pie3': '#F59E0B', 'pie4': '#EC4899', 'pieTitleTextColor': '#FFFFFF', 'pieSectionTextColor': '#FFFFFF', 'pieLegendTextColor': '#F8FAFC'}}}%%
