@@ -55,7 +55,7 @@ pie title Search Growth Mix Across Verticals
 
 ## SEO & AI Search Case Studies
 
-### Case Study 1: Grest (`grest.in`) — Scaling Refurbished Apple E-Commerce Against Category Giants
+### Case Study 1: Grest (`grest.in`) - Scaling Refurbished Apple E-Commerce Against Category Giants
 * **Tools & Platforms Used:** Google Search Console (GSC), Google Analytics 4 (GA4), SEMrush, Ahrefs, Screaming Frog, Shopify, JSON-LD Schema.
 
 **About the Company**  
@@ -83,7 +83,7 @@ Competing in India's high-intent refurbished electronics market against high-aut
 
 ---
 
-### Case Study 2: SquareOps (`squareops.com`) — B2B DevOps & Cloud Infrastructure Pipeline Growth
+### Case Study 2: SquareOps (`squareops.com`) - B2B DevOps & Cloud Infrastructure Pipeline Growth
 * **Tools & Platforms Used:** Google Search Console (GSC), Google Analytics 4 (GA4), SEMrush, Ahrefs, Screaming Frog, WordPress, Looker Studio.
 
 **About the Company**  
@@ -106,7 +106,7 @@ High-ticket B2B DevOps services face long enterprise sales cycles; generic top-o
 
 ---
 
-### Case Study 3: UnFoldMart (`unfoldmart.com` & `unfoldmart.de`) — International & German Localization SEO
+### Case Study 3: UnFoldMart (`unfoldmart.com` & `unfoldmart.de`) - International & German Localization SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Ahrefs, Screaming Frog, ProRankTracker, Ubersuggest, Webflow, AgencyAnalytics.
 
 **About the Company**  
@@ -135,7 +135,7 @@ Expanding organic client acquisition into competitive European and North America
 
 ---
 
-### Case Study 4: Atmosly (`atmosly.com`) — B2B Kubernetes & Cloud SaaS Organic Growth
+### Case Study 4: Atmosly (`atmosly.com`) - B2B Kubernetes & Cloud SaaS Organic Growth
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Ahrefs, Screaming Frog, Webflow, ChatGPT, Claude.
 
 **About the Company**  
@@ -157,7 +157,7 @@ Breaking into a competitive developer-tools and Kubernetes SaaS category require
 
 ---
 
-### Case Study 5: Flâneur Chocolates (`theflaneur.in`) — Luxury D2C E-Commerce SEO
+### Case Study 5: Flâneur Chocolates (`theflaneur.in`) - Luxury D2C E-Commerce SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Screaming Frog, Shopify, JSON-LD Structured Data.
 
 **About the Company**  
@@ -182,7 +182,7 @@ Scaling non-branded organic discovery in India's competitive gourmet gifting and
 
 ---
 
-### Case Study 6: DocTrePat (`doctrepat.co.in`) — Cross-Border Healthcare & Medical Tourism SEO
+### Case Study 6: DocTrePat (`doctrepat.co.in`) - Cross-Border Healthcare & Medical Tourism SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Ahrefs, Screaming Frog, WordPress.
 
 **About the Company**  
@@ -207,7 +207,7 @@ Capturing cross-border patient search demand required addressing region-specific
 
 ---
 
-### Case Study 7: PlayCTRL (`playctrl.co`) — Webflow E-Commerce & Niche Sports Category SEO
+### Case Study 7: PlayCTRL (`playctrl.co`) - Webflow E-Commerce & Niche Sports Category SEO
 * **Tools & Platforms Used:** Google Search Console (GSC), GA4, SEMrush, Screaming Frog, Webflow.
 
 **About the Company**  
@@ -263,5 +263,3 @@ pie title AI Search Citations Across Answer Engines (101 Total)
 ```
 
 ---
-
-*All metrics are sourced directly from Google Search Console, SEMrush property analytics, and verified client/agency performance reports.*
