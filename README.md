@@ -1,4 +1,4 @@
-# Mahak Jain — SEO Manager | Organic Growth, Technical SEO & AI Search (AEO / GEO) Lead
+# Mahak Jain - SEO Specialist | Organic Growth, Technical SEO & AI Search (AEO / GEO) Lead
 
 **Senior SEO & Organic Growth Strategist** | Gurugram, India  
 **Contact:** +91 7355413896 | mj311201@gmail.com | [LinkedIn](https://www.linkedin.com/in/mahak-jain-848319243/)
@@ -12,7 +12,7 @@ Results-driven **Senior SEO & Organic Growth Specialist** with **3+ years of pro
 Proven track record of owning multi-account SEO roadmaps, mentoring junior SEO specialists, communicating ROI directly to founders and stakeholders, and turning organic search into a predictable inbound pipeline and revenue engine.
 
 ### SEO Capabilities, Leadership & Search Stack
-* **SEO Leadership & Growth Strategy:** Full-Funnel Organic Growth Strategy, SEO Roadmap Ownership, Team Mentorship & QA (Managed 2 Junior SEOs), Direct Client Communication, Stakeholder Reporting, Competitor Gap Analysis, KPI & Pipeline Attribution.
+* **SEO Leadership & Growth Strategy:** Full-Funnel Organic Growth Strategy, SEO Roadmap Ownership, Team Mentorship & QA, Direct Client Communication, Stakeholder Reporting, Competitor Gap Analysis, KPI & Pipeline Attribution.
 * **Technical & On-Page SEO:** Crawl Budget Optimization, Indexation Management, Core Web Vitals (CWV), Site Architecture & Internal Link Equity, Website Migrations, Canonicalization, XML Sitemaps, Robots.txt, JSON-LD Structured Data (Product, Merchant Listing, Offer, AggregateRating, Breadcrumb, Organization, FAQ).
 * **Content, Intent & Off-Page SEO:** Bottom-of-Funnel (BOFU) Commercial Landing Pages, Topic Cluster & Pillar Architecture, Programmatic SEO, Search Intent Mapping (Transactional, Commercial, Informational), Editorial Content Briefs, Digital PR & Authority Link Acquisition.
 * **International, Local & AI Search:** Multilingual & Multi-Regional SEO (`hreflang`, country/city localization across **India, USA, Germany, Netherlands, Canada, Kenya, and Nigeria**), Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), LLM Citation Engineering (**ChatGPT, Gemini, Google AI Mode, Google AI Overviews, Perplexity**).
