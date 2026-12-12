@@ -38,18 +38,9 @@ Proven track record of owning multi-account SEO roadmaps, mentoring junior SEO s
 ## Organic Search & GEO/AEO Growth Framework
 
 1. **Technical & Entity Foundation:** Audit crawlability, indexation, site architecture, performance, structured data (JSON-LD), and brand entity signals so search engines and AI systems accurately crawl, understand, and trust the site.
-2. **Intent & Funnel Architecture:** Map commercial, informational, and transactional search intent across category, product, service, and comparison pages—strengthening internal linking and prioritizing pages tied to revenue and pipeline.
+2. **Intent & Funnel Architecture:** Map commercial, informational, and transactional search intent across category, product, service, and comparison pages strengthening internal linking and prioritizing pages tied to revenue and pipeline.
 3. **AEO & GEO Citation Engineering:** Structure answer-first sections, clear entity definitions, and authoritative content blocks to earn citations across **ChatGPT, Gemini, Google AI Mode, and Google AI Overviews**.
 4. **Measurement & Workflow Scale:** Track performance in GSC, GA4, SEMrush, Ahrefs, ProRankTracker, Screaming Frog, and Looker Studio/AgencyAnalytics while accelerating research, clustering, briefs, and reporting with AI and automation workflows.
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#4F46E5', 'primaryTextColor': '#FFFFFF', 'secondaryColor': '#0D9488', 'tertiaryColor': '#F59E0B', 'pie1': '#4F46E5', 'pie2': '#06B6D4', 'pie3': '#10B981', 'pie4': '#F59E0B', 'pieTitleTextColor': '#FFFFFF', 'pieSectionTextColor': '#FFFFFF', 'pieLegendTextColor': '#F8FAFC'}}}%%
-pie title Search Growth Mix Across Verticals
-    "B2B SaaS & Cloud DevOps (SquareOps, Atmosly)" : 30
-    "E-Commerce & Luxury D2C (Grest, Flaneur, PlayCTRL)" : 35
-    "International & AI Search GEO/AEO (UnFoldMart, RevFind.ai)" : 25
-    "Cross-Border Healthcare (DocTrePat)" : 10
-```
 
 ---
 
@@ -113,7 +104,7 @@ High-ticket B2B DevOps services face long enterprise sales cycles; generic top-o
 **UnFoldMart** (`unfoldmart.com` / `unfoldmart.de`) is a full-service digital growth and performance marketing agency serving B2B, SaaS, and consumer brands across **India, Germany, Canada, and the Netherlands**.
 
 **Challenge**  
-Expanding organic client acquisition into competitive European and North American markets—specifically **Germany (`DE`)**—required localized regional landing pages, accurate international targeting, and domain authority building.
+Expanding organic client acquisition into competitive European and North American markets specifically **Germany (`DE`)**-required localized regional landing pages, accurate international targeting, and domain authority building.
 
 **Strategy & Execution (What & How)**
 * **German & Multi-Regional Localization:** Built localized German service hubs and city-specific landing pages (`unfoldmart.com/de` and `unfoldmart.de`) aligned with regional search intent.
@@ -142,7 +133,7 @@ Expanding organic client acquisition into competitive European and North America
 **Atmosly** (`atmosly.com`) is a B2B cloud and Kubernetes management SaaS platform built for DevOps teams across the **United States and India** to simplify cluster operations, deployments, and cloud workflows.
 
 **Challenge**  
-Breaking into a competitive developer-tools and Kubernetes SaaS category required building topical authority from the ground up and ranking on Page 1 for commercial product-led terms.
+Breaking into a competitive developer-tools and Kubernetes SaaS category required building topical authority from the ground up and ranking on Page 1 for commercial product led terms.
 
 **Strategy & Execution (What & How)**
 * **Product-Led SEO & Use-Case Architecture:** Mapped SaaS feature pages and developer pain-point queries (Kubernetes deployment, cluster monitoring, DevOps automation) into structured topic clusters.
@@ -253,13 +244,5 @@ Traditional blue-link rankings alone no longer capture full buyer attention as d
   * **Google AI Overviews:** **3** cited pages
 * **Germany (`DE`) AI Visibility:** **12 AI-cited pages** in SEMrush DE snapshot
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#6366F1', 'primaryTextColor': '#FFFFFF', 'pie1': '#10B981', 'pie2': '#3B82F6', 'pie3': '#F59E0B', 'pie4': '#EC4899', 'pieTitleTextColor': '#FFFFFF', 'pieSectionTextColor': '#FFFFFF', 'pieLegendTextColor': '#F8FAFC'}}}%%
-pie title AI Search Citations Across Answer Engines (101 Total)
-    "ChatGPT (62 Cited Pages)" : 62
-    "Gemini (31 Cited Pages)" : 31
-    "Google AI Mode (24 Cited Pages)" : 24
-    "Google AI Overviews (3 Cited Pages)" : 3
-```
 
 ---
